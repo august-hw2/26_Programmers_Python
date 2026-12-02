@@ -1,2 +1,3 @@
 def solution(numbers):
-    return sorted(numbers)[-1]*sorted(numbers)[-2]
+    numbers.sort()
+    return numbers[-2] * numbers[-1]
