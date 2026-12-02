@@ -1,7 +1,2 @@
 def solution(my_string, n):
-    res =''
-    
-    for i in my_string:
-        res += i*n
-        
-    return res
+    return ''.join(i*n for i in my_string)
