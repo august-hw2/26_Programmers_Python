@@ -1,6 +1,5 @@
 def solution(arr):
-    res = []
+    answer = []
     for i in arr:
-        for j in range(i):
-            res.append(i)
-    return res
+        answer += [i] * i
+    return answer
