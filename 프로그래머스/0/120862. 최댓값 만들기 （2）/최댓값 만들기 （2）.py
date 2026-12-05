@@ -1,2 +1,3 @@
 def solution(numbers):
-    return max(sorted(numbers)[0]*sorted(numbers)[1], sorted(numbers)[-2]*sorted(numbers)[-1])
+    numbers = sorted(numbers)
+    return max(numbers[0] * numbers[1], numbers[-1]*numbers[-2]) 
