@@ -1,8 +1,9 @@
 def solution(order):
     s = str(order)
+    num = ['3', '6', '9']
     res = 0
     for i in s:
-        if i == "3" or i == "6" or i == "9":
+        if i in num:
             res += 1
             
     return res
