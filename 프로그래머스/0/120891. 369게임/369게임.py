@@ -1,6 +1,6 @@
 def solution(order):
     s = str(order)
-    num = ['3', '6', '9']
+    num = frozenset({'3', '6', '9'})
     res = 0
     for i in s:
         if i in num:
