@@ -1,8 +1,2 @@
 def solution(myString):
-    res = ""
-    for i in myString:
-        if i < 'l':
-            res += 'l'
-        else:
-            res += i
-    return res
+    return ''.join(['l' if i < 'l' else i for i in myString])
