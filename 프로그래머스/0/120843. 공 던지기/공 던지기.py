@@ -1,2 +1,10 @@
+from collections import deque
+
 def solution(numbers, k):
-    return numbers[2 * (k - 1) % len(numbers)]
+    numbers = deque(numbers)
+    
+    for i in range(k-1):
+        numbers.rotate(-2)
+        
+    return numbers[0]
+    
