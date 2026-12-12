@@ -4,11 +4,10 @@ def solution(n):
     
     while i<=n :
         if n%i == 0:
-            tmp.append(i)
+            if i not in tmp:
+                tmp.append(i)
             n //= i
         else:
             i += 1
-            
-    res = list(set(tmp))
     
-    return sorted(res)
+    return tmp
