@@ -4,5 +4,5 @@ def solution(cpr):
     for action in cpr:
         for i in range(len(basic_order)):
             if action == basic_order[i]:
-                answer.append(basic_order.index(action)+1)
+                answer.append(i+1)
     return answer
